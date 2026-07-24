@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>نظام العمل ولوائحه التنفيذية | عرض تفاعلي</title>
+  <meta name="description" content="عرض تفاعلي لنظام العمل ولوائحه التنفيذية مع فهرس وواجهة قراءة حديثة.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="side-panel" aria-label="فهرس العرض">
+      <div class="brand-block">
+        <img src="assets/logo.png" alt="Hamad Law Firm" class="brand-logo">
+        <div>
+          <p class="eyebrow">عرض تفاعلي</p>
+          <h1>نظام العمل ولوائحه التنفيذية</h1>
+        </div>
+      </div>
+
+      <label class="search-box" for="topicSearch">
+        <span>بحث سريع</span>
+        <input id="topicSearch" type="search" placeholder="ابحث عن موضوع أو رقم صفحة">
+      </label>
+
+      <nav class="topic-list" id="topicList" aria-label="الموضوعات المختارة"></nav>
+
+      <div class="notice">
+        <strong>تنبيه مهني</strong>
+        <p>هذه نسخة عرض وقراءة مبنية على الملف المرفق. عند الاستشهاد أو التقديم الرسمي يراجع النص النظامي الأصلي.</p>
+      </div>
+    </aside>
+
+    <main class="main-stage">
+      <header class="topbar">
+        <button class="icon-button menu-toggle" id="menuToggle" type="button" aria-label="فتح الفهرس">☰</button>
+        <div class="topbar-title">
+          <span>Hamad Law Firm</span>
+          <strong>مكتبة العمل القضائي</strong>
+        </div>
+        <div class="topbar-actions">
+          <button class="ghost-button" id="readingMode" type="button">وضع القراءة</button>
+          <a class="solid-button" href="assets/labor-law.pdf" target="_blank" rel="noopener">فتح PDF</a>
+        </div>
+      </header>
+
+      <section class="hero-section" id="intro">
+        <div class="hero-content">
+          <p class="eyebrow">نسخة تفاعلية قابلة للتحريك</p>
+          <h2>تصفح نظام العمل ولوائحه التنفيذية بواجهة منظمة وسريعة.</h2>
+          <p>تم تحويل الملف إلى عارض صفحات حديث مع فهرس موضوعي، معاينات مصغرة، تنقل مباشر، وحركات انتقال خفيفة تحافظ على الطابع القانوني الرسمي.</p>
+          <div class="hero-metrics" aria-label="ملخص الملف">
+            <span><strong>134</strong> صفحة</span>
+            <span><strong>PDF</strong> أصلي مرفق</span>
+            <span><strong>RTL</strong> دعم عربي كامل</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="assets/logo.png" alt="شعار مكتب حماد للمحاماة">
+        </div>
+      </section>
+
+      <section class="quick-cards" id="quickCards" aria-label="محاور سريعة"></section>
+
+      <section class="viewer-section" id="viewer">
+        <div class="viewer-toolbar">
+          <div>
+            <p class="eyebrow">عارض الصفحات</p>
+            <h2 id="pageTitle">صفحة 1 من 134</h2>
+          </div>
+          <div class="pager-controls">
+            <button class="icon-button" id="nextPage" type="button" aria-label="الصفحة التالية">›</button>
+            <label class="page-jump" for="pageNumber">
+              <span>صفحة</span>
+              <input id="pageNumber" type="number" min="1" max="134" value="1">
+            </label>
+            <button class="icon-button" id="prevPage" type="button" aria-label="الصفحة السابقة">‹</button>
+          </div>
+        </div>
+
+        <div class="page-layout">
+          <div class="page-frame">
+            <button class="page-nav right" id="pageForward" type="button" aria-label="التالي">›</button>
+            <img id="pageImage" src="assets/pages/page-001.png" alt="صفحة 1 من نظام العمل">
+            <button class="page-nav left" id="pageBackward" type="button" aria-label="السابق">‹</button>
+          </div>
+
+          <aside class="thumb-strip" aria-label="معاينة الصفحات">
+            <div class="thumb-header">
+              <strong>معاينة</strong>
+              <span id="thumbCount">134 صفحة</span>
+            </div>
+            <div class="thumb-grid" id="thumbGrid"></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
